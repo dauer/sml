@@ -20,9 +20,7 @@ The [SML](./src/define.h) language:
 | BRANCHNEG       |    41 |
 | BRANCHZERO      |    42 |
 | HALT            |    43 |
-|-----------------|------ |
-| Extensions              |
-|-------------------------|
+| **Extensions**          |
 | INC             |    60 |
 | DEC             |    61 |
 
